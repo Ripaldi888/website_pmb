@@ -1,0 +1,245 @@
+@import url('https://pro.fontawesome.com/releases/v6.0.0-beta1/css/allcss');
+@import url('https://fonts.googleapis.com/css2?family=Poppins&dusplay=swap');
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    /* border: 1px solid red; */
+}
+
+body {
+    background-image: url(../img/National\ University\ of\ Singapore\(1\).jpg);
+    background-position: center;
+    background-size: cover;
+    object-fit: cover;
+    /* background-repeat: no-repeat; */
+    -webkit-backdrop-filter: brightness(120%);
+    backdrop-filter: brightness(120%);
+    height: auto;  
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+
+.wrapper {
+    width: 100%;
+    background-color: #00000033;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box {
+    height: auto;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+    border-radius: 16px;
+    background-color: #D9D9D9;
+    opacity: 0.8;
+    overflow: hidden;
+    /* padding: 50px 0 ; */
+    padding-bottom: 30px;
+
+}
+
+.box form {
+    transform: translateY(10px);
+}
+
+.logo {
+    display: block;
+    margin: 0 auto;
+}
+
+.logo img {
+    /* max-width: 100%; */
+    width: 450px;
+    height: auto;
+    display: block;
+    /* padding-bottom: 150px; */
+}
+
+
+
+.head-login {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+    gap: 10px; 
+    margin-bottom: 30px;
+}
+
+.head-login a {
+    color: #00192F;
+    font-size: 2rem;
+    margin-top: 0; 
+    font-weight: 900;
+    
+}
+
+
+
+
+.input_box {
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.input_box input{
+    width: 100%;
+    padding: 10px 40px 10px 10px;
+    border: none;
+    border-bottom: 3px solid #00192F;
+    font-size: 17px;
+    outline: none;
+    background: transparent;
+    color:#00192F;
+}
+
+.input_box input::placeholder{
+    color: transparent;
+}
+
+.input_box label{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+}
+
+.input_box input:focus + label,
+.input_box input:not(:placeholder-shown) + label {
+    top: -20px;
+    font-size: 22px;
+    color: #00192F;
+}
+
+.input_box span.material-symbols-outlined {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    font-size: 24px;
+    color: #00192F;
+    font-size: 35px;
+}
+
+.remember-me{
+    justify-content: space-between;
+    display: flex;
+    transform: translateY(-40px);
+}
+
+.remember-me a{
+    color:  #00192F;
+}
+
+.tombol1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.tombol{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.loginwith{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+
+.remember-forgot{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.tombol{
+    width: 100px;
+    /* padding: 20px; */
+    height: 40px;
+    border-radius: 20px;
+    font-weight: 700;
+    background-color: #FFFFFF ;
+}
+
+
+.loginwith{
+    margin: 10px;
+    font-weight: 600;
+    color: #00192F;
+}
+
+.tombol1{
+    width: 300px;
+    height: 50px;
+    border-radius: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    background-color: #FFFFFF;
+}
+
+.tombol1 i{
+    margin-right: 10px;
+    font-size: 25px;
+}
+
+
+
+/* sign up */
+
+.bungkus1{
+    display: flex;
+    justify-content: space-between;
+}
+
+.bungkus2{
+    display: flex;
+    justify-content: space-between;
+}
+
+.box2 {
+    height: auto;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+    border-radius: 16px;
+    background-color: #D9D9D9;
+    opacity: 0.8;
+    overflow: hidden;
+    /* padding: 50px 0 ; */
+    padding-bottom: 50px;
+
+}
+
+.box2 form {
+    transform: translateY(10px);
+    width: 550px;
+}
+
+
+
+.underline{
+    text-decoration: 5px solid #00192F underline;
+}
+

@@ -1,0 +1,338 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Reset and Globals */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.5;
+}
+
+/* Variables */
+:root {
+    --color-primary: #3f93f1;
+    --color-dark-1: #1e1e1e;
+    --color-dark-2: #252527;
+    --color-light-1: #dfdfdf;
+    --color-light-2: #c4c4c4;
+    --color-sidebar-bg: #0d253f;
+    --shadow-default: 0 0 6px -1px rgba(0, 0, 0, 0.75);
+    --transition-default: all 0.3s ease;
+    --sidebar-width: 260px;
+    --sidebar-width-closed: 78px;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: var(--sidebar-width);
+    background-color: var(--color-sidebar-bg);
+    transition: var(--transition-default);
+    z-index: 100;
+    box-shadow: var(--shadow-default);
+}
+
+.sidebar.close {
+    width: var(--sidebar-width-closed);
+}
+
+/* Logo Box */
+.logo-box {
+    height: 140px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: var(--color-light-1);
+    transition: var(--transition-default);
+    border-bottom: 2px solid #fff;
+    text-decoration: none;
+    padding: 0 1rem;
+}
+
+.logo-box:hover {
+    color: #fff;
+}
+
+.logo-box img {
+    width: 30%;
+    transition: var(--transition-default);
+}
+
+.sidebar.close .logo-box img {
+    width: 80%;
+}
+
+.logo-name {
+    font-size: 1.375rem;
+    font-weight: 600;
+    margin-left: 0.5rem;
+}
+
+/* Sidebar List */
+.sidebar-list {
+    height: calc(100% - 140px);
+    padding: 2rem 0;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.sidebar-list::-webkit-scrollbar {
+    display: none;
+}
+
+.sidebar-list li {
+    transition: var(--transition-default);
+}
+
+.sidebar-list li:hover {
+    background-color: var(--color-dark-2);
+}
+
+.sidebar-list li .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 0.5rem 0;
+}
+
+.sidebar-list li.active .title {
+    background-color: var(--color-primary);
+}
+
+.sidebar-list li.active .bxs-chevron-down {
+    transform: rotate(180deg);
+}
+
+.sidebar-list li .title .link {
+    display: flex;
+    align-items: center;
+    color: var(--color-light-1);
+    text-decoration: none;
+}
+
+.sidebar-list li .title i {
+    width: var(--sidebar-width-closed);
+    text-align: center;
+    font-size: 1.25rem;
+    line-height: 3.125rem;
+}
+
+.sidebar-list li .title .name {
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+/* Submenu */
+.sidebar-list li .submenu {
+    height: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition: var(--transition-default);
+}
+
+.sidebar-list li.dropdown.active .submenu {
+    height: auto;
+    opacity: 1;
+    pointer-events: auto;
+    padding: 0.5rem 0.5rem 1rem 5rem;
+    background-color: var(--color-dark-2);
+}
+
+.submenu .link {
+    color: var(--color-light-2);
+    font-size: 0.9375rem;
+    padding: 0.5rem 0;
+    text-decoration: none;
+    transition: var(--transition-default);
+    display: block;
+}
+
+.submenu .link:hover {
+    color: #fff;
+}
+
+/* Closed Sidebar States */
+.sidebar.close .logo-name,
+.sidebar.close .title .name,
+.sidebar.close .title .bxs-chevron-down {
+    display: none;
+}
+
+.sidebar.close .sidebar-list li .submenu {
+    position: absolute;
+    left: 100%;
+    top: 0;
+    margin-top: 0;
+    padding: 1rem;
+    border-radius: 0 6px 6px 0;
+    min-width: 200px;
+    opacity: 0;
+    pointer-events: none;
+    background-color: var(--color-dark-2);
+}
+
+.sidebar.close .sidebar-list li:hover .submenu {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Main Content Area */
+.home {
+    position: relative;
+    left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    min-height: 90px;
+    background-color: var(--color-sidebar-bg);
+    transition: var(--transition-default);
+    color: #fff;
+    z-index: 99;
+    box-shadow: var(--shadow-default);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar.close ~ .home {
+    left: var(--sidebar-width-closed);
+    width: calc(100% - var(--sidebar-width-closed));
+}
+
+.toggle-sidebar {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.toggle-sidebar i {
+    font-size: 2rem;
+    color: #fff;
+}
+
+.people {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 1.25rem;
+}
+
+.gambar img {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Main Content */
+.main-content {
+    position: relative;
+    left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    transition: var(--transition-default);
+    padding: 2rem;
+}
+
+.sidebar.close ~ .main-content {
+    left: var(--sidebar-width-closed);
+    width: calc(100% - var(--sidebar-width-closed));
+}
+
+.announcement {
+    background-color: var(--color-sidebar-bg);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.title-announcement {
+    padding: 1.5rem;
+    color: #fff;
+    font-family: "Josefin Sans", serif;
+    font-size: 1.875rem;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.announcement table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+.announcement .th {
+    background-color: var(--color-dark-1);
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+.announcement .th-info {
+    width: auto;
+}
+
+.announcement td {
+    background-color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Responsive Design */
+@media (max-width: 1080px) {
+    :root {
+        --sidebar-width: 240px;
+    }
+}
+
+@media (max-width: 774px) {
+    :root {
+        --sidebar-width: 220px;
+    }
+    
+    .title-announcement {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 560px) {
+    .sidebar {
+        width: var(--sidebar-width-closed);
+    }
+    
+    .home,
+    .main-content {
+        left: var(--sidebar-width-closed);
+        width: calc(100% - var(--sidebar-width-closed));
+    }
+    
+    .logo-name,
+    .title .name,
+    .title .bxs-chevron-down {
+        display: none;
+    }
+}

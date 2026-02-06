@@ -1,0 +1,82 @@
+/* *{
+    border: 1px solid red;
+} */
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.body-exam{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url(../img/2022-09-07.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+}
+
+
+
+.container.exam {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    /* background: #fff; */
+    background: transparent;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 1px 8px 5px rgba(0,0,0,0.53);
+    -webkit-box-shadow: 0px 1px 8px 5px rgba(0,0,0,0.53);
+    -moz-box-shadow: 0px 1px 8px 5px rgba(0,0,0,0.53);
+    width: 550px;
+    height: 600px;
+    border-left: 8px solid #ffffff;
+    border-top: 3px solid #0d253f;
+    border-right: 8px solid #ffffff;
+    border-bottom: 3px solid #ffffff;
+    border-radius: 20px ;
+}
+
+.gambarimg img {
+    max-width: 150px;
+    /* margin-bottom: 15px;  */
+}
+
+
+.tulisanlagi{
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #ffff;
+    /* text-shadow: 1px 4px 16px rgba(255,255,255,0.6); */
+    
+}
+
+.tulisan h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    color: #ffff;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.tombolbutton .btn {
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.tombolbutton .btn-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.tombolbutton .btn-success:hover {
+    background-color: #186428;
+}
